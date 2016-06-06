@@ -24,4 +24,12 @@
 
 `git clone https://github.com/yaoweibin/ngx_http_substitutions_filter_module`
 
+`git clone https://github.com/bymaximus/ngx_cache_purge`
+
+`git clone https://github.com/SakhCom/ngx_cache_status_module`
+
 `-with-ld-opt='-rpath,/usr/lib/liblua.so' --add-module=/root/ngx_devel_kit --add-module=/root/lua-nginx-module`
+
+`location /cache-stat {
+    cache_status;
+}`
